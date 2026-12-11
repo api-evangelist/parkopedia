@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-With the roll-out of connected cars, services such as live traffic and live parking have become standard requirements. Parkopedia leads the market in parking data services, with 90 million parking spaces globally across 90 countries, available via the Parkopedia parking API or feed.
+Parkopedia provides comprehensive parking data and services for drivers, automotive manufacturers, and parking operators worldwide. Leveraging a global database of over 90 million parking spaces across 90 countries, the platform offers real‑time availability, pricing, and navigation integration. Its APIs enable developers to embed parking information into in‑car systems, mobile apps, and navigation platforms, supporting connected‑car ecosystems, EV charging locations, and indoor mapping solutions. The business also supplies analytics and data feeds for urban planning and mobility services, positioning itself as a leading source of parking intelligence.
 
 **Areas:** Parking · Connected Vehicles · Mobility · Mapping · Location Data
 
@@ -72,18 +72,40 @@ With the roll-out of connected cars, services such as live traffic and live park
 
 Everything profiled for Parkopedia is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/parkopedia/](https://apis.io/providers/parkopedia/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (4)
 
 - [Parkopedia](https://apis.io/apis/parkopedia/parkopedia/) — With the roll-out of connected cars, services such as live traffic and live parking have become standard requirements. Parkopedia leads the market in…
+- [Parkopedia Health API](https://apis.io/apis/parkopedia/parkopedia-health-api/) — The Health API from Parkopedia, for health.
+- [Parkopedia Ingestor API](https://apis.io/apis/parkopedia/parkopedia-ingestor-api-api/) — The Ingestor Api API from Parkopedia, for ingestor api.
+- [Parkopedia Photos API](https://apis.io/apis/parkopedia/parkopedia-photos-api/) — The photos API from Parkopedia, for photos.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Parkopedia Agentic Access](https://apis.io/agentic-access/parkopedia/parkopedia-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Parkopedia Context](https://apis.io/jsonld/parkopedia/parkopedia-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Parkopedia API Rules](https://apis.io/rules/parkopedia/parkopedia-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Parkopedia Authentication](https://apis.io/security/parkopedia/parkopedia-authentication/)
 - [Parkopedia Domain Security](https://apis.io/security/parkopedia/parkopedia-domain-security/)
 
 #### Plans and pricing (1)
@@ -110,20 +132,21 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://business.parkopedia.com/)
 - [Blog](https://business.parkopedia.com/blog/rss.xml)
+- [Terms of service](https://www.parkopedia.com/terms-and-conditions/)
 - [GitHub](https://github.com/Parkopedia)
 
 ## API Evangelist rating
 
-**Kin Score 9.7** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 8.7** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
 **Agent readiness 0.6** — human-only
 
@@ -148,8 +171,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/parkopedia/](https://apis.io/providers/parkopedia/).
 
