@@ -89,6 +89,13 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Parkopedia Agentic Access](https://apis.io/agentic-access/parkopedia/parkopedia-agentic-access/)
 
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [Body_photo_endpoint_photos_v1__provider_name__post](https://apis.io/schemas/parkopedia/parkopedia-body-photo-endpoint-photos-v1-provider-name-post/)
+- [HealthCheckResponse](https://apis.io/schemas/parkopedia/parkopedia-health-check-response/)
+
 #### JSON-LD (1)
 
 Linked-data contexts for the provider's vocabulary.
